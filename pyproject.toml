@@ -1,0 +1,18 @@
+[project]
+name = "mujoco-cfrp-hand-layup"
+version = "0.1.0"
+description = "Automated CFRP broadgoods hand-layup simulation in MuJoCo"
+requires-python = ">=3.11"
+dependencies = [
+    "mujoco>=3.2.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
